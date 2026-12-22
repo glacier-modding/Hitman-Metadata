@@ -1,0 +1,1128 @@
+[
+  {
+    "game": "h1",
+    "version": "1.0.0",
+    "releaseDate": "2016-03-10",
+    "variant": "pre.1",
+    "steamManifestId": "4256586891090309482"
+  },
+  {
+    "game": "h1",
+    "version": "1.0.0",
+    "releaseDate": "2016-03-11",
+    "steamManifestId": "2727546899498333280"
+  },
+  {
+    "game": "h1",
+    "version": "1.0.3",
+    "releaseDate": "2016-04-05",
+    "steamManifestId": "3986145444297316895"
+  },
+  {
+    "game": "h1",
+    "version": "1.1.0",
+    "releaseDate": "2016-04-21",
+    "steamManifestId": "6883041247182940447"
+  },
+  {
+    "game": "h1",
+    "version": "1.1.0",
+    "releaseDate": "2016-04-26",
+    "variant": "hotfix.1",
+    "steamManifestId": "2355471548751421688"
+  },
+  {
+    "game": "h1",
+    "version": "1.1.0",
+    "releaseDate": "2016-04-27",
+    "variant": "hotfix.2",
+    "steamManifestId": "6408702371578704077"
+  },
+  {
+    "game": "h1",
+    "version": "1.1.2",
+    "releaseDate": "2016-04-28",
+    "steamManifestId": "8149887166101019788"
+  },
+  {
+    "game": "h1",
+    "version": "1.1.2",
+    "releaseDate": "2016-05-03",
+    "variant": "hotfix.1",
+    "steamManifestId": "7074620041728105130"
+  },
+  {
+    "game": "h1",
+    "version": "1.1.2",
+    "releaseDate": "2016-05-13",
+    "variant": "hotfix.2",
+    "steamManifestId": "101945421037440286",
+    "elusiveTargetIds": [
+      15
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.1.2",
+    "releaseDate": "2016-05-20",
+    "variant": "hotfix.3",
+    "steamManifestId": "6717582078475013793"
+  },
+  {
+    "game": "h1",
+    "version": "1.1.2",
+    "releaseDate": "2016-05-27",
+    "variant": "hotfix.4",
+    "steamManifestId": "1373012973381948336",
+    "elusiveTargetIds": [
+      3
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.2.0",
+    "releaseDate": "2016-05-31",
+    "steamManifestId": "4011354611921344554"
+  },
+  {
+    "game": "h1",
+    "version": "1.2.2",
+    "releaseDate": "2016-06-08",
+    "steamManifestId": "1707971976230150862",
+    "elusiveTargetIds": [
+      1
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.2.2",
+    "releaseDate": "2016-06-14",
+    "variant": "hotfix.1",
+    "steamManifestId": "8196406712205006467",
+    "elusiveTargetIds": [
+      26
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.2.2",
+    "releaseDate": "2016-07-01",
+    "variant": "hotfix.2",
+    "steamManifestId": "6321490510458701434",
+    "elusiveTargetIds": [
+      7
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.2.2",
+    "releaseDate": "2016-07-15",
+    "variant": "hotfix.3",
+    "steamManifestId": "715746925354665101",
+    "elusiveTargetIds": [
+      10
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.3.0",
+    "releaseDate": "2016-07-19",
+    "steamManifestId": "4943397358187719986"
+  },
+  {
+    "game": "h1",
+    "version": "1.3.0",
+    "releaseDate": "2016-07-21",
+    "variant": "hotfix.1",
+    "steamManifestId": "912428909079563858",
+    "elusiveTargetIds": [
+      41
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.3.0",
+    "releaseDate": "2016-07-25",
+    "variant": "hotfix.2",
+    "steamManifestId": "1216981549588922578"
+  },
+  {
+    "game": "h1",
+    "version": "1.3.0",
+    "releaseDate": "2016-08-05",
+    "variant": "hotfix.3",
+    "steamManifestId": "1268915344283344698",
+    "elusiveTargetIds": [
+      5
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.4.0",
+    "releaseDate": "2016-08-16",
+    "steamManifestId": "7275170890118402394"
+  },
+  {
+    "game": "h1",
+    "version": "1.4.0",
+    "releaseDate": "2016-08-19",
+    "variant": "hotfix.1",
+    "steamManifestId": "8687434523969476737"
+  },
+  {
+    "game": "h1",
+    "version": "1.4.0",
+    "releaseDate": "2016-08-26",
+    "variant": "hotfix.2",
+    "steamManifestId": "1708587592624872747",
+    "elusiveTargetIds": [
+      36
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.4.3",
+    "releaseDate": "2016-09-06",
+    "steamManifestId": "1877417390645507175"
+  },
+  {
+    "game": "h1",
+    "version": "1.4.3",
+    "releaseDate": "2016-09-16",
+    "variant": "hotfix.1",
+    "steamManifestId": "2277683049752982766",
+    "elusiveTargetIds": [
+      36,
+      18
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.5.1",
+    "releaseDate": "2016-09-22",
+    "variant": "pre.1",
+    "steamManifestId": "6387774487171330995"
+  },
+  {
+    "game": "h1",
+    "version": "1.5.1",
+    "releaseDate": "2016-09-27",
+    "steamManifestId": "4138537197000417240"
+  },
+  {
+    "game": "h1",
+    "version": "1.5.1",
+    "releaseDate": "2016-10-11",
+    "variant": "hotfix.1",
+    "steamManifestId": "1875972256616211361"
+  },
+  {
+    "game": "h1",
+    "version": "1.5.1",
+    "releaseDate": "2016-10-14",
+    "variant": "hotfix.2",
+    "steamManifestId": "1048266519499966436",
+    "elusiveTargetIds": [
+      16
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.5.1",
+    "releaseDate": "2016-10-21",
+    "variant": "hotfix.3",
+    "steamManifestId": "6812811294394748139"
+  },
+  {
+    "game": "h1",
+    "version": "1.6.0",
+    "releaseDate": "2016-10-31",
+    "steamManifestId": "2448140223738631762"
+  },
+  {
+    "game": "h1",
+    "version": "1.6.0",
+    "releaseDate": "2016-11-01",
+    "variant": "hotfix.1",
+    "steamManifestId": "2923113155273556014"
+  },
+  {
+    "game": "h1",
+    "version": "1.6.0",
+    "releaseDate": "2016-11-18",
+    "variant": "hotfix.2",
+    "steamManifestId": "3389500746592337871",
+    "elusiveTargetIds": [
+      27
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.7.0",
+    "releaseDate": "2016-11-22",
+    "variant": "pre.1",
+    "steamManifestId": "2745518334993139883"
+  },
+  {
+    "game": "h1",
+    "version": "1.7.0",
+    "releaseDate": "2016-11-22",
+    "variant": "pre.2",
+    "steamManifestId": "6378822594486489743"
+  },
+  {
+    "game": "h1",
+    "version": "1.7.0",
+    "releaseDate": "2016-11-28",
+    "steamManifestId": "3656622798918416728"
+  },
+  {
+    "game": "h1",
+    "version": "1.7.0",
+    "releaseDate": "2016-12-02",
+    "variant": "hotfix.1",
+    "steamManifestId": "3441004527077657399"
+  },
+  {
+    "game": "h1",
+    "version": "1.8.0",
+    "releaseDate": "2016-12-13",
+    "steamManifestId": "2832959493433781953"
+  },
+  {
+    "game": "h1",
+    "version": "1.8.0",
+    "releaseDate": "2016-12-16",
+    "variant": "hotfix.1",
+    "steamManifestId": "437108097155313405"
+  },
+  {
+    "game": "h1",
+    "version": "1.8.0",
+    "releaseDate": "2016-12-22",
+    "variant": "hotfix.2",
+    "steamManifestId": "809016393006402577",
+    "elusiveTargetIds": [
+      13
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.8.0",
+    "releaseDate": "2017-01-13",
+    "variant": "hotfix.3",
+    "steamManifestId": "6096052673924821644",
+    "elusiveTargetIds": [
+      24
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.8.0",
+    "releaseDate": "2017-01-27",
+    "variant": "hotfix.4",
+    "steamManifestId": "6832003164214128203",
+    "elusiveTargetIds": [
+      28
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.9.0",
+    "releaseDate": "2017-01-31",
+    "steamManifestId": "4742440510775684045"
+  },
+  {
+    "game": "h1",
+    "version": "1.9.0",
+    "releaseDate": "2017-02-02",
+    "variant": "hotfix.1",
+    "steamManifestId": "8038394807543200681"
+  },
+  {
+    "game": "h1",
+    "version": "1.9.0",
+    "releaseDate": "2017-02-10",
+    "variant": "hotfix.2",
+    "steamManifestId": "5155357446306557790",
+    "elusiveTargetIds": [
+      6
+    ]
+  },
+  {
+    "game": "h1",
+    "version": "1.9.0",
+    "releaseDate": "2017-02-14",
+    "variant": "hotfix.3",
+    "steamManifestId": "4390706780141632216"
+  },
+  {
+    "game": "h1",
+    "version": "1.9.0",
+    "releaseDate": "2017-02-24",
+    "variant": "hotfix.4",
+    "steamManifestId": "8003818516744103929"
+  },
+  {
+    "game": "h1",
+    "version": "1.10.0",
+    "releaseDate": "2017-03-14",
+    "steamManifestId": "8264336280323447139"
+  },
+  {
+    "game": "h1",
+    "version": "1.10.0",
+    "releaseDate": "2017-03-17",
+    "variant": "hotfix.1",
+    "steamManifestId": "6882711705042218032"
+  },
+  {
+    "game": "h1",
+    "version": "1.10.1",
+    "releaseDate": "2017-03-30",
+    "steamManifestId": "5298369138514565185"
+  },
+  {
+    "game": "h1",
+    "version": "1.10.1",
+    "releaseDate": "2017-04-07",
+    "variant": "hotfix.1",
+    "steamManifestId": "8622456749495336949"
+  },
+  {
+    "game": "h1",
+    "version": "1.10.1",
+    "releaseDate": "2017-05-05",
+    "variant": "hotfix.2",
+    "steamManifestId": "791425866354890003"
+  },
+  {
+    "game": "h1",
+    "version": "1.11.1",
+    "releaseDate": "2017-06-20",
+    "steamManifestId": "7015847986158411533"
+  },
+  {
+    "game": "h1",
+    "version": "1.11.1",
+    "releaseDate": "2017-06-22",
+    "variant": "pre.1",
+    "steamManifestId": "4561722386008939509"
+  },
+  {
+    "game": "h1",
+    "version": "1.11.2",
+    "releaseDate": "2017-06-23",
+    "steamManifestId": "5989256161294489925"
+  },
+  {
+    "game": "h1",
+    "version": "1.12.1",
+    "releaseDate": "2017-07-13",
+    "steamManifestId": "7555555547897577959"
+  },
+  {
+    "game": "h1",
+    "version": "1.12.2",
+    "releaseDate": "2017-10-02",
+    "steamManifestId": "8699063771432631437"
+  },
+  {
+    "game": "h1",
+    "version": "1.13.1",
+    "releaseDate": "2017-11-07",
+    "steamManifestId": "1619248190285198609"
+  },
+  {
+    "game": "h1",
+    "version": "1.13.2",
+    "releaseDate": "2017-11-07",
+    "steamManifestId": "1233322186183054487"
+  },
+  {
+    "game": "h1",
+    "version": "1.13.2",
+    "releaseDate": "2017-12-19",
+    "variant": "hotfix.1",
+    "steamManifestId": "1764784514289624344"
+  },
+  {
+    "game": "h1",
+    "version": "1.14.1",
+    "releaseDate": "2018-05-11",
+    "steamManifestId": "8363029358827278844"
+  },
+  {
+    "game": "h1",
+    "version": "1.14.2",
+    "releaseDate": "2018-05-24",
+    "steamManifestId": "397877558478951031"
+  },
+  {
+    "game": "h1",
+    "version": "1.14.3",
+    "releaseDate": "2018-10-01",
+    "steamManifestId": "6937606595337726611"
+  },
+  {
+    "game": "h1",
+    "version": "1.14.3",
+    "releaseDate": "2018-11-08",
+    "variant": "hotfix.1",
+    "steamManifestId": "2394597926771942185"
+  },
+  {
+    "game": "h1",
+    "version": "1.15.0",
+    "releaseDate": "2018-12-11",
+    "variant": "pre.1",
+    "steamManifestId": "755897846977010327"
+  },
+  {
+    "game": "h1",
+    "version": "1.15.0",
+    "releaseDate": "2019-10-03",
+    "steamManifestId": "6346880599536507991"
+  },
+  {
+    "game": "h1",
+    "version": "1.15.0",
+    "releaseDate": "2020-11-09",
+    "variant": "hotfix.1",
+    "steamManifestId": "479376489240449529"
+  },
+  {
+    "game": "h1",
+    "version": "1.16.0",
+    "releaseDate": "2021-03-30",
+    "epicBuildVersion": "4226454"
+  },
+  {
+    "game": "h2",
+    "version": "2.10.1",
+    "releaseDate": "2018-11-13",
+    "steamManifestId": "511207850750340806"
+  },
+  {
+    "game": "h2",
+    "version": "2.10.1",
+    "releaseDate": "2018-11-16",
+    "variant": "hotfix.1",
+    "steamManifestId": "8509729352856117966"
+  },
+  {
+    "game": "h2",
+    "version": "2.11.0",
+    "releaseDate": "2018-11-20",
+    "steamManifestId": "5322812538229407848"
+  },
+  {
+    "game": "h2",
+    "version": "2.12.0",
+    "releaseDate": "2018-12-18",
+    "steamManifestId": "8591738259076414395"
+  },
+  {
+    "game": "h2",
+    "version": "2.12.0",
+    "releaseDate": "2018-12-21",
+    "variant": "hotfix.1",
+    "steamManifestId": "5509059485261807734"
+  },
+  {
+    "game": "h2",
+    "version": "2.13.0",
+    "releaseDate": "2019-01-21",
+    "steamManifestId": "7980961512660409248"
+  },
+  {
+    "game": "h2",
+    "version": "2.13.0",
+    "releaseDate": "2019-01-25",
+    "variant": "hotfix.1",
+    "steamManifestId": "8035288888566373759"
+  },
+  {
+    "game": "h2",
+    "version": "2.13.0",
+    "releaseDate": "2019-01-30",
+    "variant": "hotfix.2",
+    "steamManifestId": "1151401190505261251"
+  },
+  {
+    "game": "h2",
+    "version": "2.13.0",
+    "releaseDate": "2019-02-19",
+    "variant": "hotfix.3",
+    "steamManifestId": "620466224295076870"
+  },
+  {
+    "game": "h2",
+    "version": "2.14.0",
+    "releaseDate": "2019-02-26",
+    "steamManifestId": "5843829824054577469"
+  },
+  {
+    "game": "h2",
+    "version": "2.14.0",
+    "releaseDate": "2019-03-06",
+    "variant": "hotfix.1",
+    "steamManifestId": "4493429474313673618"
+  },
+  {
+    "game": "h2",
+    "version": "2.14.0",
+    "releaseDate": "2019-03-08",
+    "variant": "hotfix.2",
+    "steamManifestId": "214165340088492572"
+  },
+  {
+    "game": "h2",
+    "version": "2.20.0",
+    "releaseDate": "2019-03-26",
+    "steamManifestId": "1770138572483283299"
+  },
+  {
+    "game": "h2",
+    "version": "2.21.0",
+    "releaseDate": "2019-04-30",
+    "steamManifestId": "3584885650099514898"
+  },
+  {
+    "game": "h2",
+    "version": "2.21.0",
+    "releaseDate": "2019-05-03",
+    "variant": "hotfix.1",
+    "steamManifestId": "2910071522676482116"
+  },
+  {
+    "game": "h2",
+    "version": "2.30.0",
+    "releaseDate": "2019-05-28",
+    "steamManifestId": "499844747813554536"
+  },
+  {
+    "game": "h2",
+    "version": "2.30.0",
+    "releaseDate": "2019-06-07",
+    "variant": "hotfix.1",
+    "steamManifestId": "1149938601912591294"
+  },
+  {
+    "game": "h2",
+    "version": "2.40.0",
+    "releaseDate": "2019-06-25",
+    "steamManifestId": "8814479658079614796"
+  },
+  {
+    "game": "h2",
+    "version": "2.50.0",
+    "releaseDate": "2019-07-30",
+    "steamManifestId": "4277469868991063150"
+  },
+  {
+    "game": "h2",
+    "version": "2.50.0",
+    "releaseDate": "2019-08-01",
+    "variant": "hotfix.1",
+    "steamManifestId": "7516546489106524453"
+  },
+  {
+    "game": "h2",
+    "version": "2.50.3",
+    "releaseDate": "2019-08-02",
+    "steamManifestId": "7197015183477222272"
+  },
+  {
+    "game": "h2",
+    "version": "2.60.0",
+    "releaseDate": "2019-08-27",
+    "steamManifestId": "5538643283912849950"
+  },
+  {
+    "game": "h2",
+    "version": "2.70.1",
+    "releaseDate": "2019-09-24",
+    "steamManifestId": "3601270397856193807"
+  },
+  {
+    "game": "h2",
+    "version": "2.70.1",
+    "releaseDate": "2019-10-03",
+    "variant": "hotfix.1",
+    "steamManifestId": "1092875732208948103"
+  },
+  {
+    "game": "h2",
+    "version": "2.71.0",
+    "releaseDate": "2019-10-22",
+    "steamManifestId": "8930627592176398548"
+  },
+  {
+    "game": "h2",
+    "version": "2.71.0",
+    "releaseDate": "2019-10-25",
+    "variant": "hotfix.1",
+    "steamManifestId": "887531670471160960"
+  },
+  {
+    "game": "h2",
+    "version": "2.72.0",
+    "releaseDate": "2019-11-19",
+    "steamManifestId": "7975839196061199486"
+  },
+  {
+    "game": "h2",
+    "version": "2.72.0",
+    "releaseDate": "2019-11-21",
+    "variant": "hotfix.1",
+    "steamManifestId": "3877791446022770033"
+  },
+  {
+    "game": "h2",
+    "version": "2.72.0",
+    "releaseDate": "2019-12-20",
+    "variant": "hotfix.2",
+    "steamManifestId": "8646082315483330643"
+  },
+  {
+    "game": "h2",
+    "version": "2.72.0",
+    "releaseDate": "2020-06-16",
+    "variant": "hotfix.3",
+    "steamManifestId": "7099553322875185033"
+  },
+  {
+    "game": "h2",
+    "version": "2.72.0",
+    "releaseDate": "2020-06-17",
+    "variant": "hotfix.4",
+    "steamManifestId": "6992261498842561880"
+  },
+  {
+    "game": "h2",
+    "version": "2.72.0",
+    "releaseDate": "2020-11-09",
+    "variant": "hotfix.5",
+    "steamManifestId": "8459619149605152992"
+  },
+  {
+    "game": "h3",
+    "version": "3.10.0",
+    "releaseDate": "2021-01-20",
+    "epicBuildVersion": "4446006"
+  },
+  {
+    "game": "h3",
+    "version": "3.10.0",
+    "releaseDate": "2021-01-21",
+    "variant": "hotfix.1",
+    "epicBuildVersion": "4466613"
+  },
+  {
+    "game": "h3",
+    "version": "3.10.1",
+    "releaseDate": "2021-01-23",
+    "epicBuildVersion": "4472392"
+  },
+  {
+    "game": "h3",
+    "version": "3.11.0",
+    "releaseDate": "2021-02-23",
+    "epicBuildVersion": "4564176"
+  },
+  {
+    "game": "h3",
+    "version": "3.20.0",
+    "releaseDate": "2021-03-30",
+    "epicBuildVersion": "4635444"
+  },
+  {
+    "game": "h3",
+    "version": "3.20.0",
+    "releaseDate": "2021-04-06",
+    "variant": "hotfix.1",
+    "epicBuildVersion": "4685799"
+  },
+  {
+    "game": "h3",
+    "version": "3.30.0",
+    "releaseDate": "2021-05-10",
+    "epicBuildVersion": "4763566"
+  },
+  {
+    "game": "h3",
+    "version": "3.40.0",
+    "releaseDate": "2021-06-15",
+    "epicBuildVersion": "4879673"
+  },
+  {
+    "game": "h3",
+    "version": "3.40.1",
+    "releaseDate": "2021-06-23",
+    "epicBuildVersion": "4916414"
+  },
+  {
+    "game": "h3",
+    "version": "3.50.0",
+    "releaseDate": "2021-07-27",
+    "epicBuildVersion": "5010755"
+  },
+  {
+    "game": "h3",
+    "version": "3.50.0",
+    "releaseDate": "2021-08-31",
+    "variant": "hotfix.1",
+    "epicBuildVersion": "5086890"
+  },
+  {
+    "game": "h3",
+    "version": "3.70.0",
+    "releaseDate": "2021-09-28",
+    "epicBuildVersion": "5191698"
+  },
+  {
+    "game": "h3",
+    "version": "3.70.0",
+    "releaseDate": "2021-10-01",
+    "variant": "hotfix.1",
+    "epicBuildVersion": "5220846"
+  },
+  {
+    "game": "h3",
+    "version": "3.70.0",
+    "releaseDate": "2021-10-26",
+    "variant": "hotfix.2",
+    "epicBuildVersion": "5259620"
+  },
+  {
+    "game": "h3",
+    "version": "3.100.0",
+    "releaseDate": "2022-01-20",
+    "steamManifestId": "3902189938284110581",
+    "epicBuildVersion": "5527099"
+  },
+  {
+    "game": "h3",
+    "version": "3.100.0",
+    "releaseDate": "2022-01-21",
+    "variant": "hotfix.1",
+    "steamManifestId": "3616963494886024195",
+    "epicBuildVersion": "5540627"
+  },
+  {
+    "game": "h3",
+    "version": "3.100.0",
+    "releaseDate": "2022-01-31",
+    "variant": "hotfix.2",
+    "steamManifestId": "8924469489751784366",
+    "epicBuildVersion": "5561401"
+  },
+  {
+    "game": "h3",
+    "version": "3.110.1",
+    "releaseDate": "2022-05-24",
+    "steamManifestId": "2244167751737065138",
+    "epicBuildVersion": "5898594"
+  },
+  {
+    "game": "h3",
+    "version": "3.110.1",
+    "releaseDate": "2022-05-24",
+    "variant": "hotfix.1",
+    "epicBuildVersion": "5915918"
+  },
+  {
+    "game": "h3",
+    "version": "3.120.0",
+    "releaseDate": "2022-07-26",
+    "steamManifestId": "1587269672222714171",
+    "epicBuildVersion": "6041891"
+  },
+  {
+    "game": "h3",
+    "version": "3.130.0",
+    "releaseDate": "2022-10-06",
+    "steamManifestId": "182129136748469362",
+    "epicBuildVersion": "6239328"
+  },
+  {
+    "game": "h3",
+    "version": "3.140.0",
+    "releaseDate": "2023-01-26",
+    "steamManifestId": "8905605137959754095",
+    "epicBuildVersion": "6519315"
+  },
+  {
+    "game": "h3",
+    "version": "3.150.1",
+    "releaseDate": "2023-05-11",
+    "steamManifestId": "8964670781144179508",
+    "epicBuildVersion": "6782587"
+  },
+  {
+    "game": "h3",
+    "version": "3.160.0",
+    "releaseDate": "2023-08-17",
+    "steamManifestId": "413982561460909428",
+    "epicBuildVersion": "6984506"
+  },
+  {
+    "game": "h3",
+    "version": "3.170.0",
+    "releaseDate": "2023-10-26",
+    "steamManifestId": "7119630746195606636"
+  },
+  {
+    "game": "h3",
+    "version": "3.170.0",
+    "releaseDate": "2023-10-27",
+    "variant": "hotfix.1",
+    "steamManifestId": "7212820752207909797"
+  },
+  {
+    "game": "h3",
+    "version": "3.170.1",
+    "releaseDate": "2023-10-31",
+    "steamManifestId": "583463383929905977",
+    "epicBuildVersion": "7255037"
+  },
+  {
+    "game": "h3",
+    "version": "3.180.0",
+    "releaseDate": "2024-03-21",
+    "steamManifestId": "2691824735524352346",
+    "epicBuildVersion": "7548001"
+  },
+  {
+    "game": "h3",
+    "version": "3.180.0",
+    "releaseDate": "2024-03-22",
+    "releaseDateUncertain": true,
+    "variant": "hotfix.1",
+    "epicBuildVersion": "7628109"
+  },
+  {
+    "game": "h3",
+    "version": "3.190.0",
+    "releaseDate": "2024-06-27",
+    "steamManifestId": "3342871334266827735",
+    "epicBuildVersion": "7836435",
+    "elusiveTargetIds": [
+      58
+    ]
+  },
+  {
+    "game": "h3",
+    "version": "3.190.0",
+    "releaseDate": "2024-06-28",
+    "variant": "hotfix.1",
+    "steamManifestId": "5003081500283837184"
+  },
+  {
+    "game": "h3",
+    "version": "3.200.0",
+    "releaseDate": "2024-09-12",
+    "steamManifestId": "1304651127213885772",
+    "epicBuildVersion": "8054457"
+  },
+  {
+    "game": "h3",
+    "version": "3.210.1",
+    "releaseDate": "2024-12-12",
+    "steamManifestId": "3369603310032422544",
+    "epicBuildVersion": "8338779",
+    "elusiveTargetIds": [
+      59
+    ]
+  },
+  {
+    "game": "h3",
+    "version": "3.210.2",
+    "releaseDate": "2024-12-20",
+    "steamManifestId": "1007177791479719056",
+    "epicBuildVersion": "8385130"
+  },
+  {
+    "game": "h3",
+    "version": "3.220.0",
+    "releaseDate": "2025-03-27",
+    "steamManifestId": "8600814998895655653",
+    "epicBuildVersion": "8619160"
+  },
+  {
+    "game": "h3",
+    "version": "3.220.1",
+    "releaseDate": "2025-04-10"
+  },
+  {
+    "game": "h3",
+    "version": "3.220.2",
+    "releaseDate": "2025-04-10",
+    "steamManifestId": "2672127975667806282",
+    "epicBuildVersion": "8717556"
+  },
+  {
+    "game": "h3",
+    "version": "3.230.0",
+    "releaseDate": "2025-06-06",
+    "steamManifestId": "6711704740148543453",
+    "epicBuildVersion": "8867373",
+    "elusiveTargetIds": [
+      60
+    ]
+  },
+  {
+    "game": "h3",
+    "version": "3.230.1",
+    "releaseDate": "2025-08-25",
+    "steamManifestId": "3672902092979765206",
+    "epicBuildVersion": "9122428"
+  },
+  {
+    "game": "h3",
+    "version": "3.230.5",
+    "releaseDate": "2025-08-25"
+  },
+  {
+    "game": "h3",
+    "version": "3.230.5",
+    "releaseDate": null,
+    "variant": "hotfix.1"
+  },
+  {
+    "game": "h3",
+    "version": "3.230.6",
+    "releaseDate": "2025-08-26"
+  },
+  {
+    "game": "h3",
+    "version": "3.230.7",
+    "releaseDate": "2025-08-27"
+  },
+  {
+    "game": "h3",
+    "version": "3.240.1",
+    "releaseDate": "2025-09-25",
+    "steamManifestId": "8609847986114318815",
+    "epicBuildVersion": "9242611",
+    "elusiveTargetIds": [
+      61
+    ]
+  },
+  {
+    "game": "h3",
+    "version": "3.240.3",
+    "releaseDate": "2025-10-30",
+    "steamManifestId": "4291319238449960041",
+    "epicBuildVersion": "9383409"
+  },
+  {
+    "game": "h3",
+    "version": "3.250.0",
+    "releaseDate": "2025-12-01",
+    "steamManifestId": "9210823321173687524",
+    "epicBuildVersion": "9476200",
+    "elusiveTargetIds": [
+      62
+    ]
+  },
+  {
+    "game": "h3",
+    "version": "3.250.0",
+    "releaseDate": null,
+    "variant": "hotfix.1"
+  },
+  {
+    "game": "h3",
+    "version": "3.250.1",
+    "releaseDate": "2026-01-27",
+    "steamManifestId": "7154788651668996559"
+  },
+  {
+    "game": "h3",
+    "version": "3.260.1",
+    "releaseDate": "2026-02-25",
+    "steamManifestId": "3082065360189430621",
+    "epicBuildVersion": "9753972"
+  },
+  {
+    "game": "h3",
+    "version": "3.260.1",
+    "releaseDate": null,
+    "variant": "hotfix.1"
+  },
+  {
+    "game": "h3",
+    "version": "3.270.0",
+    "releaseDate": "2026-06-06",
+    "steamManifestId": "5604189710016205281",
+    "epicBuildVersion": "10212273",
+    "elusiveTargetIds": [
+      64
+    ]
+  },
+  {
+    "game": "h3",
+    "version": "3.270.1",
+    "releaseDate": "2026-06-12",
+    "steamManifestId": "8577875111335820028",
+    "epicBuildVersion": "10269511"
+  },
+  {
+    "game": "h3",
+    "version": "3.280.0",
+    "releaseDate": "2026-08-27",
+    "steamManifestId": "5408453574472182733",
+    "epicBuildVersion": "10546568",
+    "elusiveTargetIds": [
+      65
+    ]
+  },
+  {
+    "game": "h3",
+    "version": "3.290.0",
+    "releaseDate": "2026-10-29"
+  },
+  {
+    "game": "h3",
+    "version": "3.290.1",
+    "releaseDate": "2026-10-29",
+    "steamManifestId": "4825366641951946410",
+    "epicBuildVersion": "10815549",
+    "elusiveTargetIds": [
+      66
+    ]
+  },
+  {
+    "game": "h3",
+    "version": "3.300.0",
+    "releaseDate": "2026-11-03",
+    "variant": "pre.1"
+  },
+  {
+    "game": "h3",
+    "version": "3.290.1",
+    "releaseDate": "2026-11-03",
+    "variant": "hotfix.1",
+    "steamManifestId": "8769533441894878410",
+    "epicBuildVersion": "10848232"
+  },
+  {
+    "game": "h3",
+    "version": "3.300.0",
+    "releaseDate": "2026-11-26",
+    "steamManifestId": "7089081254931784928",
+    "epicBuildVersion": "10917124",
+    "elusiveTargetIds": [
+      67
+    ]
+  },
+  {
+    "game": "h3",
+    "version": "3.300.1",
+    "releaseDate": "2026-12-11",
+    "steamManifestId": "3267375352663361340",
+    "epicBuildVersion": "10999916"
+  }
+]

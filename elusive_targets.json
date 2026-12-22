@@ -1,0 +1,372 @@
+[
+  {
+    "codename": "White Russian",
+    "name": "The Identity Thief",
+    "location": "Paris"
+  },
+  {
+    "codename": "Sazerac",
+    "name": "The Prince",
+    "location": "Sapienza"
+  },
+  {
+    "codename": "Caipirinha",
+    "name": "The Badboy",
+    "location": "Sapienza"
+  },
+  {
+    "codename": "Mint Julep",
+    "name": "The Congressman",
+    "location": "Sapienza"
+  },
+  {
+    "codename": "Negroni",
+    "name": "The Brothers? (The Ice Cube?)",
+    "location": "Marrakesh"
+  },
+  {
+    "codename": "Margarita",
+    "name": "The Broker",
+    "location": "Paris"
+  },
+  {
+    "codename": "Bloody Mary",
+    "name": "The Warlord",
+    "location": "Bangkok"
+  },
+  {
+    "codename": "Screwdriver",
+    "name": "The Gunrunner",
+    "location": "Marrakesh"
+  },
+  {
+    "codename": "Singapore Sling",
+    "name": "The Operative",
+    "location": "(Sapienza?)"
+  },
+  {
+    "codename": "Sangria",
+    "name": "The Torturer",
+    "location": "Bangkok"
+  },
+  {
+    "codename": "Pisco Sour",
+    "name": "The Twin",
+    "location": "Sapienza"
+  },
+  {
+    "codename": "Mai Tai",
+    "name": "The Entertainer",
+    "location": "Marrakesh"
+  },
+  {
+    "codename": "Mojito",
+    "name": "The Paparazzo",
+    "location": "Paris"
+  },
+  {
+    "codename": "Martini",
+    "name": "The Food Critic",
+    "location": "Bangkok"
+  },
+  {
+    "codename": "Moscow Mule",
+    "name": "The Surgeons",
+    "location": "Hokkaido"
+  },
+  {
+    "codename": "Tequila Sunrise",
+    "name": "The Forger",
+    "location": "Paris"
+  },
+  {
+    "codename": "Cosmopolitan",
+    "name": "The Fixer",
+    "location": "Marrakesh"
+  },
+  {
+    "codename": "Dark and Stormy",
+    "name": "The Documentarian",
+    "location": "Sapienza"
+  },
+  {
+    "codename": "Kir Royal",
+    "name": "The Pharmacist",
+    "location": "Paris"
+  },
+  {
+    "codename": "Harvey Wallbanger",
+    "name": "The Guru",
+    "location": "Sapienza"
+  },
+  {
+    "codename": "Spritzer",
+    "name": "The Gambler",
+    "location": "Bangkok"
+  },
+  {
+    "codename": "Paloma",
+    "name": "The Gunner",
+    "location": "Marrakesh"
+  },
+  {
+    "codename": "Zombie",
+    "name": "The Partners",
+    "location": "Sapienza"
+  },
+  {
+    "codename": "Brass Monkey",
+    "name": "The Ex-Dictator",
+    "location": "Bangkok"
+  },
+  {
+    "codename": "Bushwacker",
+    "name": "The Chameleon",
+    "location": "Colorado"
+  },
+  {
+    "codename": "Dirty Octopus",
+    "name": "The Fugitive",
+    "location": "Hokkaido"
+  },
+  {
+    "codename": "Shandy",
+    "name": "The Sensation",
+    "location": "Paris"
+  },
+  {
+    "codename": "Sakini",
+    "name": "The Chef",
+    "location": "Paris"
+  },
+  {
+    "codename": "Lumumba",
+    "name": "The Blackmailer",
+    "location": "Paris"
+  },
+  {
+    "codename": "Pink Panther",
+    "name": "The Burglar",
+    "location": "Paris"
+  },
+  {
+    "codename": "Sidecar",
+    "name": "The Playboy",
+    "location": "Sapienza"
+  },
+  {
+    "codename": "Pilsner",
+    "name": "The Tourist",
+    "location": "Marrakesh"
+  },
+  {
+    "codename": "Bronx",
+    "name": "Patient Zero (The Rogue?)",
+    "location": "Hokkaido"
+  },
+  {
+    "codename": "Snakebite",
+    "name": "The Conditioner",
+    "location": "Colorado"
+  },
+  {
+    "codename": "Hot Toddy",
+    "name": "The Angel Of Death",
+    "location": "Marrakesh"
+  },
+  {
+    "codename": "Race Horse",
+    "name": "The E-Sportsman",
+    "location": "(Marrakesh?)"
+  },
+  {
+    "codename": "Kamikaze",
+    "name": "The Black Hat",
+    "location": "Paris"
+  },
+  {
+    "codename": "Mudslide",
+    "name": "The Bad Robinson",
+    "location": "Bangkok"
+  },
+  {
+    "codename": "Tamagozake",
+    "name": "The Doomsayer",
+    "location": "Bangkok"
+  },
+  {
+    "codename": "Flirtini",
+    "name": "The Bookkeeper",
+    "location": "Colorado"
+  },
+  {
+    "codename": "The Last Word",
+    "name": "The Author",
+    "location": "Sapienza"
+  },
+  {
+    "codename": "Quadruple Rum and Coke",
+    "name": "The Wild Card",
+    "location": "Sapienza"
+  },
+  {
+    "codename": "Sambuca",
+    "name": "The Undying",
+    "location": "Miami"
+  },
+  {
+    "codename": "Adonis",
+    "name": "The Politician",
+    "location": "Hawke’s Bay"
+  },
+  {
+    "codename": "Corpse Reviver",
+    "name": "The Deceivers",
+    "location": "Sapienza"
+  },
+  {
+    "codename": "Alabama Slammer",
+    "name": "The Serial Killer",
+    "location": "Whittleton Creek"
+  },
+  {
+    "codename": "Golden Doublet",
+    "name": "The Appraiser",
+    "location": "Isle of Sgàil"
+  },
+  {
+    "codename": "Highball",
+    "name": "The Revolutionary",
+    "location": "Santa Fortuna"
+  },
+  {
+    "codename": "Sambuca 2",
+    "name": "The Undying Returns",
+    "location": "Miami"
+  },
+  {
+    "codename": "Skittle Bomb",
+    "name": "The Stowaway",
+    "location": "Isle of Sgàil"
+  },
+  {
+    "codename": "Bramble",
+    "name": "The Collector",
+    "location": "Dartmoor"
+  },
+  {
+    "codename": "Radler",
+    "name": "The Liability",
+    "location": "Berlin"
+  },
+  {
+    "codename": "Jockey Club",
+    "name": "The Iconoclast",
+    "location": "Mendoza"
+  },
+  {
+    "codename": "Clerico",
+    "name": "The Heartbreaker",
+    "location": "Mendoza"
+  },
+  {
+    "codename": "Vesper",
+    "name": "The Procurers",
+    "location": "Dartmoor"
+  },
+  {
+    "codename": "Red Snapper",
+    "name": "The Rage",
+    "location": "Chongqing"
+  },
+  {
+    "codename": "Gibson",
+    "name": "The Ascensionist",
+    "location": "Dubai"
+  },
+  {
+    "codename": "Tomorrowland",
+    "name": "The Drop",
+    "location": "Berlin"
+  },
+  {
+    "codename": "Penicillin",
+    "name": "The Disruptor",
+    "location": "Isle of Sgàil"
+  },
+  {
+    "codename": "Lambic",
+    "name": "The Splitter",
+    "location": "Chongqing"
+  },
+  {
+    "codename": "French Martini",
+    "name": "The Banker",
+    "location": "Paris"
+  },
+  {
+    "codename": "Baiju",
+    "name": "The Infiltrator",
+    "location": "Bangkok"
+  },
+  {
+    "codename": "Bellini",
+    "name": "The Reflection",
+    "location": "Hokkaido"
+  },
+  {
+    "codename": "Filur",
+    "name": "The Harbinger",
+    "location": "Dartmoor"
+  },
+  {
+    "codename": "Pomada",
+    "name": "The Wizard",
+    "location": "Isle of Sgàil"
+  },
+  {
+    "codename": "Greentini",
+    "name": "The Herbalist",
+    "location": "Haven Island"
+  },
+  {
+    "codename": "Shamrock",
+    "name": "The Host",
+    "location": "Hawke’s Bay"
+  },
+  {
+    "codename": "Grog",
+    "name": "The Mutiny",
+    "location": "Ambrose Island"
+  },
+  {
+    "codename": "Blue Blazer",
+    "name": "The Director",
+    "location": "Paris"
+  },
+  {
+    "codename": "Mimosa",
+    "name": "The Enforcer",
+    "location": "Sapienza"
+  },
+  {
+    "codename": "Gin Fizz",
+    "name": "The Extractor",
+    "location": "Marrakesh"
+  },
+  {
+    "codename": "Gimlet",
+    "name": "The Veteran",
+    "location": "Bangkok"
+  },
+  {
+    "codename": "Black Russian",
+    "name": "The Mercenary",
+    "location": "Colorado"
+  },
+  {
+    "codename": "Sea Breeze",
+    "name": "The Controller",
+    "location": "Hokkaido"
+  }
+]

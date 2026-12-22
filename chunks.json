@@ -1,0 +1,1006 @@
+[
+  {
+    "name": "chunk0.rpkg",
+    "locationKey": "chunk0"
+  },
+  {
+    "name": "chunk0langjp.rpkg",
+    "locationKey": "chunk0"
+  },
+  {
+    "name": "patch0.rpkg",
+    "locationKey": null
+  },
+  {
+    "name": "chunk0patch1.rpkg",
+    "locationKey": "chunk0"
+  },
+  {
+    "name": "chunk0patch2.rpkg",
+    "locationKey": "chunk0"
+  },
+  {
+    "name": "dlc0.rpkg",
+    "locationKey": "dlc0"
+  },
+  {
+    "name": "dlc0patch1.rpkg",
+    "locationKey": "dlc0"
+  },
+  {
+    "name": "dlc0patch2.rpkg",
+    "locationKey": "dlc0"
+  },
+  {
+    "name": "dlc1.rpkg",
+    "locationKey": "dlc1"
+  },
+  {
+    "name": "dlc1patch1.rpkg",
+    "locationKey": "dlc1"
+  },
+  {
+    "name": "dlc1patch2.rpkg",
+    "locationKey": "dlc1"
+  },
+  {
+    "name": "dlc2.rpkg",
+    "locationKey": "dlc2"
+  },
+  {
+    "name": "dlc2patch1.rpkg",
+    "locationKey": "dlc2"
+  },
+  {
+    "name": "dlc2patch2.rpkg",
+    "locationKey": "dlc2"
+  },
+  {
+    "name": "dlc3.rpkg",
+    "locationKey": "dlc3"
+  },
+  {
+    "name": "dlc3patch1.rpkg",
+    "locationKey": "dlc3"
+  },
+  {
+    "name": "dlc3patch2.rpkg",
+    "locationKey": "dlc3"
+  },
+  {
+    "name": "dlc4.rpkg",
+    "locationKey": "dlc4"
+  },
+  {
+    "name": "dlc4patch1.rpkg",
+    "locationKey": "dlc4"
+  },
+  {
+    "name": "dlc4patch2.rpkg",
+    "locationKey": "dlc4"
+  },
+  {
+    "name": "dlc5.rpkg",
+    "locationKey": "dlc5"
+  },
+  {
+    "name": "dlc5patch1.rpkg",
+    "locationKey": "dlc5"
+  },
+  {
+    "name": "dlc5patch2.rpkg",
+    "locationKey": "dlc5"
+  },
+  {
+    "name": "dlc6.rpkg",
+    "locationKey": "dlc6"
+  },
+  {
+    "name": "dlc6patch1.rpkg",
+    "locationKey": "dlc6"
+  },
+  {
+    "name": "dlc6patch2.rpkg",
+    "locationKey": "dlc6"
+  },
+  {
+    "name": "chunk0langjppatch1.rpkg",
+    "locationKey": "chunk0"
+  },
+  {
+    "name": "dlc0langjp.rpkg",
+    "locationKey": "dlc0"
+  },
+  {
+    "name": "dlc0langjppatch1.rpkg",
+    "locationKey": "dlc0"
+  },
+  {
+    "name": "dlc1langjp.rpkg",
+    "locationKey": "dlc1"
+  },
+  {
+    "name": "dlc1langjppatch1.rpkg",
+    "locationKey": "dlc1"
+  },
+  {
+    "name": "dlc2langjp.rpkg",
+    "locationKey": "dlc2"
+  },
+  {
+    "name": "dlc2langjppatch1.rpkg",
+    "locationKey": "dlc2"
+  },
+  {
+    "name": "dlc3langjp.rpkg",
+    "locationKey": "dlc3"
+  },
+  {
+    "name": "dlc3langjppatch1.rpkg",
+    "locationKey": "dlc3"
+  },
+  {
+    "name": "dlc4langjp.rpkg",
+    "locationKey": "dlc4"
+  },
+  {
+    "name": "dlc4langjppatch1.rpkg",
+    "locationKey": "dlc4"
+  },
+  {
+    "name": "dlc5langjp.rpkg",
+    "locationKey": "dlc5"
+  },
+  {
+    "name": "dlc5langjppatch1.rpkg",
+    "locationKey": "dlc5"
+  },
+  {
+    "name": "dlc6langjp.rpkg",
+    "locationKey": "dlc6"
+  },
+  {
+    "name": "dlc6langjppatch1.rpkg",
+    "locationKey": "dlc6"
+  },
+  {
+    "name": "chunk0patch3.rpkg",
+    "locationKey": "chunk0"
+  },
+  {
+    "name": "chunk0patch4.rpkg",
+    "locationKey": "chunk0"
+  },
+  {
+    "name": "dlc0patch3.rpkg",
+    "locationKey": "dlc0"
+  },
+  {
+    "name": "dlc0patch4.rpkg",
+    "locationKey": "dlc0"
+  },
+  {
+    "name": "dlc1patch3.rpkg",
+    "locationKey": "dlc1"
+  },
+  {
+    "name": "dlc1patch4.rpkg",
+    "locationKey": "dlc1"
+  },
+  {
+    "name": "dlc2patch3.rpkg",
+    "locationKey": "dlc2"
+  },
+  {
+    "name": "dlc2patch4.rpkg",
+    "locationKey": "dlc2"
+  },
+  {
+    "name": "dlc3patch3.rpkg",
+    "locationKey": "dlc3"
+  },
+  {
+    "name": "dlc3patch4.rpkg",
+    "locationKey": "dlc3"
+  },
+  {
+    "name": "dlc4patch3.rpkg",
+    "locationKey": "dlc4"
+  },
+  {
+    "name": "dlc4patch4.rpkg",
+    "locationKey": "dlc4"
+  },
+  {
+    "name": "dlc5patch3.rpkg",
+    "locationKey": "dlc5"
+  },
+  {
+    "name": "dlc5patch4.rpkg",
+    "locationKey": "dlc5"
+  },
+  {
+    "name": "dlc6patch3.rpkg",
+    "locationKey": "dlc6"
+  },
+  {
+    "name": "dlc6patch4.rpkg",
+    "locationKey": "dlc6"
+  },
+  {
+    "name": "dlc7.rpkg",
+    "locationKey": "dlc7"
+  },
+  {
+    "name": "dlc8.rpkg",
+    "locationKey": "dlc8"
+  },
+  {
+    "name": "dlc8patch1.rpkg",
+    "locationKey": "dlc8"
+  },
+  {
+    "name": "dlc8patch2.rpkg",
+    "locationKey": "dlc8"
+  },
+  {
+    "name": "dlc8patch3.rpkg",
+    "locationKey": "dlc8"
+  },
+  {
+    "name": "dlc8patch4.rpkg",
+    "locationKey": "dlc8"
+  },
+  {
+    "name": "dlc9.rpkg",
+    "locationKey": "dlc9"
+  },
+  {
+    "name": "dlc9patch1.rpkg",
+    "locationKey": "dlc9"
+  },
+  {
+    "name": "dlc9patch2.rpkg",
+    "locationKey": "dlc9"
+  },
+  {
+    "name": "dlc9patch3.rpkg",
+    "locationKey": "dlc9"
+  },
+  {
+    "name": "dlc9patch4.rpkg",
+    "locationKey": "dlc9"
+  },
+  {
+    "name": "dlc10.rpkg",
+    "locationKey": "dlc10"
+  },
+  {
+    "name": "dlc10patch1.rpkg",
+    "locationKey": "dlc10"
+  },
+  {
+    "name": "dlc10patch2.rpkg",
+    "locationKey": "dlc10"
+  },
+  {
+    "name": "dlc10patch3.rpkg",
+    "locationKey": "dlc10"
+  },
+  {
+    "name": "dlc10patch4.rpkg",
+    "locationKey": "dlc10"
+  },
+  {
+    "name": "dlc11.rpkg",
+    "locationKey": "dlc11"
+  },
+  {
+    "name": "dlc11patch1.rpkg",
+    "locationKey": "dlc11"
+  },
+  {
+    "name": "dlc11patch2.rpkg",
+    "locationKey": "dlc11"
+  },
+  {
+    "name": "dlc11patch3.rpkg",
+    "locationKey": "dlc11"
+  },
+  {
+    "name": "dlc11patch4.rpkg",
+    "locationKey": "dlc11"
+  },
+  {
+    "name": "dlc12.rpkg",
+    "locationKey": "dlc12"
+  },
+  {
+    "name": "dlc12patch1.rpkg",
+    "locationKey": "dlc12"
+  },
+  {
+    "name": "dlc12patch2.rpkg",
+    "locationKey": "dlc12"
+  },
+  {
+    "name": "dlc12patch3.rpkg",
+    "locationKey": "dlc12"
+  },
+  {
+    "name": "dlc12patch4.rpkg",
+    "locationKey": "dlc12"
+  },
+  {
+    "name": "dlc13.rpkg",
+    "locationKey": "dlc13"
+  },
+  {
+    "name": "dlc13patch1.rpkg",
+    "locationKey": "dlc13"
+  },
+  {
+    "name": "dlc13patch2.rpkg",
+    "locationKey": "dlc13"
+  },
+  {
+    "name": "dlc13patch3.rpkg",
+    "locationKey": "dlc13"
+  },
+  {
+    "name": "dlc13patch4.rpkg",
+    "locationKey": "dlc13"
+  },
+  {
+    "name": "dlc15.rpkg",
+    "locationKey": "dlc15"
+  },
+  {
+    "name": "dlc15patch1.rpkg",
+    "locationKey": "dlc15"
+  },
+  {
+    "name": "dlc15patch2.rpkg",
+    "locationKey": "dlc15"
+  },
+  {
+    "name": "dlc18.rpkg",
+    "locationKey": "dlc18"
+  },
+  {
+    "name": "dlc18patch1.rpkg",
+    "locationKey": "dlc18"
+  },
+  {
+    "name": "dlc18patch2.rpkg",
+    "locationKey": "dlc18"
+  },
+  {
+    "name": "dlc16.rpkg",
+    "locationKey": "dlc16"
+  },
+  {
+    "name": "dlc16patch1.rpkg",
+    "locationKey": "dlc16"
+  },
+  {
+    "name": "dlc16patch2.rpkg",
+    "locationKey": "dlc16"
+  },
+  {
+    "name": "dlc19.rpkg",
+    "locationKey": "dlc19"
+  },
+  {
+    "name": "dlc19patch1.rpkg",
+    "locationKey": "dlc19"
+  },
+  {
+    "name": "dlc19patch2.rpkg",
+    "locationKey": "dlc19"
+  },
+  {
+    "name": "dlc14.rpkg",
+    "locationKey": "dlc14"
+  },
+  {
+    "name": "dlc14patch1.rpkg",
+    "locationKey": "dlc14"
+  },
+  {
+    "name": "dlc14patch2.rpkg",
+    "locationKey": "dlc14"
+  },
+  {
+    "name": "dlc17.rpkg",
+    "locationKey": "dlc17"
+  },
+  {
+    "name": "dlc17patch1.rpkg",
+    "locationKey": "dlc17"
+  },
+  {
+    "name": "dlc17patch2.rpkg",
+    "locationKey": "dlc17"
+  },
+  {
+    "name": "chunk1.rpkg",
+    "locationKey": "chunk1"
+  },
+  {
+    "name": "chunk10.rpkg",
+    "locationKey": "chunk10"
+  },
+  {
+    "name": "chunk10patch1.rpkg",
+    "locationKey": "chunk10"
+  },
+  {
+    "name": "chunk10patch2.rpkg",
+    "locationKey": "chunk10"
+  },
+  {
+    "name": "chunk10patch3.rpkg",
+    "locationKey": "chunk10"
+  },
+  {
+    "name": "chunk10patch4.rpkg",
+    "locationKey": "chunk10"
+  },
+  {
+    "name": "chunk11.rpkg",
+    "locationKey": "chunk11"
+  },
+  {
+    "name": "chunk11patch1.rpkg",
+    "locationKey": "chunk11"
+  },
+  {
+    "name": "chunk11patch2.rpkg",
+    "locationKey": "chunk11"
+  },
+  {
+    "name": "chunk11patch3.rpkg",
+    "locationKey": "chunk11"
+  },
+  {
+    "name": "chunk11patch4.rpkg",
+    "locationKey": "chunk11"
+  },
+  {
+    "name": "chunk12.rpkg",
+    "locationKey": "chunk12"
+  },
+  {
+    "name": "chunk12patch1.rpkg",
+    "locationKey": "chunk12"
+  },
+  {
+    "name": "chunk12patch2.rpkg",
+    "locationKey": "chunk12"
+  },
+  {
+    "name": "chunk12patch3.rpkg",
+    "locationKey": "chunk12"
+  },
+  {
+    "name": "chunk12patch4.rpkg",
+    "locationKey": "chunk12"
+  },
+  {
+    "name": "chunk13.rpkg",
+    "locationKey": "chunk13"
+  },
+  {
+    "name": "chunk13patch1.rpkg",
+    "locationKey": "chunk13"
+  },
+  {
+    "name": "chunk13patch2.rpkg",
+    "locationKey": "chunk13"
+  },
+  {
+    "name": "chunk13patch3.rpkg",
+    "locationKey": "chunk13"
+  },
+  {
+    "name": "chunk13patch4.rpkg",
+    "locationKey": "chunk13"
+  },
+  {
+    "name": "chunk14.rpkg",
+    "locationKey": "chunk14"
+  },
+  {
+    "name": "chunk14patch1.rpkg",
+    "locationKey": "chunk14"
+  },
+  {
+    "name": "chunk14patch2.rpkg",
+    "locationKey": "chunk14"
+  },
+  {
+    "name": "chunk14patch3.rpkg",
+    "locationKey": "chunk14"
+  },
+  {
+    "name": "chunk14patch4.rpkg",
+    "locationKey": "chunk14"
+  },
+  {
+    "name": "chunk15.rpkg",
+    "locationKey": "chunk15"
+  },
+  {
+    "name": "chunk15patch1.rpkg",
+    "locationKey": "chunk15"
+  },
+  {
+    "name": "chunk15patch2.rpkg",
+    "locationKey": "chunk15"
+  },
+  {
+    "name": "chunk15patch3.rpkg",
+    "locationKey": "chunk15"
+  },
+  {
+    "name": "chunk15patch4.rpkg",
+    "locationKey": "chunk15"
+  },
+  {
+    "name": "chunk16.rpkg",
+    "locationKey": "chunk16"
+  },
+  {
+    "name": "chunk16patch1.rpkg",
+    "locationKey": "chunk16"
+  },
+  {
+    "name": "chunk16patch2.rpkg",
+    "locationKey": "chunk16"
+  },
+  {
+    "name": "chunk16patch3.rpkg",
+    "locationKey": "chunk16"
+  },
+  {
+    "name": "chunk16patch4.rpkg",
+    "locationKey": "chunk16"
+  },
+  {
+    "name": "chunk17.rpkg",
+    "locationKey": "chunk17"
+  },
+  {
+    "name": "chunk17patch1.rpkg",
+    "locationKey": "chunk17"
+  },
+  {
+    "name": "chunk17patch2.rpkg",
+    "locationKey": "chunk17"
+  },
+  {
+    "name": "chunk17patch3.rpkg",
+    "locationKey": "chunk17"
+  },
+  {
+    "name": "chunk17patch4.rpkg",
+    "locationKey": "chunk17"
+  },
+  {
+    "name": "chunk18.rpkg",
+    "locationKey": "chunk18"
+  },
+  {
+    "name": "chunk18patch1.rpkg",
+    "locationKey": "chunk18"
+  },
+  {
+    "name": "chunk18patch2.rpkg",
+    "locationKey": "chunk18"
+  },
+  {
+    "name": "chunk18patch3.rpkg",
+    "locationKey": "chunk18"
+  },
+  {
+    "name": "chunk18patch4.rpkg",
+    "locationKey": "chunk18"
+  },
+  {
+    "name": "chunk19.rpkg",
+    "locationKey": "chunk19"
+  },
+  {
+    "name": "chunk19patch1.rpkg",
+    "locationKey": "chunk19"
+  },
+  {
+    "name": "chunk19patch2.rpkg",
+    "locationKey": "chunk19"
+  },
+  {
+    "name": "chunk19patch3.rpkg",
+    "locationKey": "chunk19"
+  },
+  {
+    "name": "chunk19patch4.rpkg",
+    "locationKey": "chunk19"
+  },
+  {
+    "name": "chunk1patch1.rpkg",
+    "locationKey": "chunk1"
+  },
+  {
+    "name": "chunk1patch2.rpkg",
+    "locationKey": "chunk1"
+  },
+  {
+    "name": "chunk1patch3.rpkg",
+    "locationKey": "chunk1"
+  },
+  {
+    "name": "chunk1patch4.rpkg",
+    "locationKey": "chunk1"
+  },
+  {
+    "name": "chunk2.rpkg",
+    "locationKey": "chunk2"
+  },
+  {
+    "name": "chunk20.rpkg",
+    "locationKey": "chunk20"
+  },
+  {
+    "name": "chunk20patch1.rpkg",
+    "locationKey": "chunk20"
+  },
+  {
+    "name": "chunk20patch2.rpkg",
+    "locationKey": "chunk20"
+  },
+  {
+    "name": "chunk20patch3.rpkg",
+    "locationKey": "chunk20"
+  },
+  {
+    "name": "chunk20patch4.rpkg",
+    "locationKey": "chunk20"
+  },
+  {
+    "name": "chunk21.rpkg",
+    "locationKey": "chunk21"
+  },
+  {
+    "name": "chunk21patch1.rpkg",
+    "locationKey": "chunk21"
+  },
+  {
+    "name": "chunk21patch2.rpkg",
+    "locationKey": "chunk21"
+  },
+  {
+    "name": "chunk21patch3.rpkg",
+    "locationKey": "chunk21"
+  },
+  {
+    "name": "chunk21patch4.rpkg",
+    "locationKey": "chunk21"
+  },
+  {
+    "name": "chunk22.rpkg",
+    "locationKey": "chunk22"
+  },
+  {
+    "name": "chunk22patch1.rpkg",
+    "locationKey": "chunk22"
+  },
+  {
+    "name": "chunk22patch2.rpkg",
+    "locationKey": "chunk22"
+  },
+  {
+    "name": "chunk22patch3.rpkg",
+    "locationKey": "chunk22"
+  },
+  {
+    "name": "chunk22patch4.rpkg",
+    "locationKey": "chunk22"
+  },
+  {
+    "name": "chunk23.rpkg",
+    "locationKey": "chunk23"
+  },
+  {
+    "name": "chunk23patch1.rpkg",
+    "locationKey": "chunk23"
+  },
+  {
+    "name": "chunk23patch2.rpkg",
+    "locationKey": "chunk23"
+  },
+  {
+    "name": "chunk23patch3.rpkg",
+    "locationKey": "chunk23"
+  },
+  {
+    "name": "chunk23patch4.rpkg",
+    "locationKey": "chunk23"
+  },
+  {
+    "name": "chunk24.rpkg",
+    "locationKey": "chunk24"
+  },
+  {
+    "name": "chunk24patch1.rpkg",
+    "locationKey": "chunk24"
+  },
+  {
+    "name": "chunk24patch2.rpkg",
+    "locationKey": "chunk24"
+  },
+  {
+    "name": "chunk24patch3.rpkg",
+    "locationKey": "chunk24"
+  },
+  {
+    "name": "chunk24patch4.rpkg",
+    "locationKey": "chunk24"
+  },
+  {
+    "name": "chunk25.rpkg",
+    "locationKey": "chunk25"
+  },
+  {
+    "name": "chunk25patch1.rpkg",
+    "locationKey": "chunk25"
+  },
+  {
+    "name": "chunk25patch2.rpkg",
+    "locationKey": "chunk25"
+  },
+  {
+    "name": "chunk25patch3.rpkg",
+    "locationKey": "chunk25"
+  },
+  {
+    "name": "chunk25patch4.rpkg",
+    "locationKey": "chunk25"
+  },
+  {
+    "name": "chunk26.rpkg",
+    "locationKey": "chunk26"
+  },
+  {
+    "name": "chunk26patch1.rpkg",
+    "locationKey": "chunk26"
+  },
+  {
+    "name": "chunk26patch2.rpkg",
+    "locationKey": "chunk26"
+  },
+  {
+    "name": "chunk26patch3.rpkg",
+    "locationKey": "chunk26"
+  },
+  {
+    "name": "chunk26patch4.rpkg",
+    "locationKey": "chunk26"
+  },
+  {
+    "name": "chunk27.rpkg",
+    "locationKey": "chunk27"
+  },
+  {
+    "name": "chunk27patch1.rpkg",
+    "locationKey": "chunk27"
+  },
+  {
+    "name": "chunk27patch2.rpkg",
+    "locationKey": "chunk27"
+  },
+  {
+    "name": "chunk27patch3.rpkg",
+    "locationKey": "chunk27"
+  },
+  {
+    "name": "chunk27patch4.rpkg",
+    "locationKey": "chunk27"
+  },
+  {
+    "name": "chunk28.rpkg",
+    "locationKey": "chunk28"
+  },
+  {
+    "name": "chunk28patch1.rpkg",
+    "locationKey": "chunk28"
+  },
+  {
+    "name": "chunk29.rpkg",
+    "locationKey": "chunk29"
+  },
+  {
+    "name": "chunk29patch1.rpkg",
+    "locationKey": "chunk29"
+  },
+  {
+    "name": "chunk2patch1.rpkg",
+    "locationKey": "chunk2"
+  },
+  {
+    "name": "chunk2patch2.rpkg",
+    "locationKey": "chunk2"
+  },
+  {
+    "name": "chunk2patch3.rpkg",
+    "locationKey": "chunk2"
+  },
+  {
+    "name": "chunk2patch4.rpkg",
+    "locationKey": "chunk2"
+  },
+  {
+    "name": "chunk3.rpkg",
+    "locationKey": "chunk3"
+  },
+  {
+    "name": "chunk3patch1.rpkg",
+    "locationKey": "chunk3"
+  },
+  {
+    "name": "chunk3patch2.rpkg",
+    "locationKey": "chunk3"
+  },
+  {
+    "name": "chunk3patch3.rpkg",
+    "locationKey": "chunk3"
+  },
+  {
+    "name": "chunk3patch4.rpkg",
+    "locationKey": "chunk3"
+  },
+  {
+    "name": "chunk4.rpkg",
+    "locationKey": "chunk4"
+  },
+  {
+    "name": "chunk4patch1.rpkg",
+    "locationKey": "chunk4"
+  },
+  {
+    "name": "chunk4patch2.rpkg",
+    "locationKey": "chunk4"
+  },
+  {
+    "name": "chunk4patch3.rpkg",
+    "locationKey": "chunk4"
+  },
+  {
+    "name": "chunk4patch4.rpkg",
+    "locationKey": "chunk4"
+  },
+  {
+    "name": "chunk5.rpkg",
+    "locationKey": "chunk5"
+  },
+  {
+    "name": "chunk5patch1.rpkg",
+    "locationKey": "chunk5"
+  },
+  {
+    "name": "chunk5patch2.rpkg",
+    "locationKey": "chunk5"
+  },
+  {
+    "name": "chunk5patch3.rpkg",
+    "locationKey": "chunk5"
+  },
+  {
+    "name": "chunk5patch4.rpkg",
+    "locationKey": "chunk5"
+  },
+  {
+    "name": "chunk6.rpkg",
+    "locationKey": "chunk6"
+  },
+  {
+    "name": "chunk6patch1.rpkg",
+    "locationKey": "chunk6"
+  },
+  {
+    "name": "chunk6patch2.rpkg",
+    "locationKey": "chunk6"
+  },
+  {
+    "name": "chunk6patch3.rpkg",
+    "locationKey": "chunk6"
+  },
+  {
+    "name": "chunk6patch4.rpkg",
+    "locationKey": "chunk6"
+  },
+  {
+    "name": "chunk7.rpkg",
+    "locationKey": "chunk7"
+  },
+  {
+    "name": "chunk7patch1.rpkg",
+    "locationKey": "chunk7"
+  },
+  {
+    "name": "chunk7patch2.rpkg",
+    "locationKey": "chunk7"
+  },
+  {
+    "name": "chunk7patch3.rpkg",
+    "locationKey": "chunk7"
+  },
+  {
+    "name": "chunk7patch4.rpkg",
+    "locationKey": "chunk7"
+  },
+  {
+    "name": "chunk8.rpkg",
+    "locationKey": "chunk8"
+  },
+  {
+    "name": "chunk8patch1.rpkg",
+    "locationKey": "chunk8"
+  },
+  {
+    "name": "chunk8patch2.rpkg",
+    "locationKey": "chunk8"
+  },
+  {
+    "name": "chunk8patch3.rpkg",
+    "locationKey": "chunk8"
+  },
+  {
+    "name": "chunk8patch4.rpkg",
+    "locationKey": "chunk8"
+  },
+  {
+    "name": "chunk9.rpkg",
+    "locationKey": "chunk9"
+  },
+  {
+    "name": "chunk9patch1.rpkg",
+    "locationKey": "chunk9"
+  },
+  {
+    "name": "chunk9patch2.rpkg",
+    "locationKey": "chunk9"
+  },
+  {
+    "name": "chunk9patch3.rpkg",
+    "locationKey": "chunk9"
+  },
+  {
+    "name": "chunk9patch4.rpkg",
+    "locationKey": "chunk9"
+  },
+  {
+    "name": "chunk30.rpkg",
+    "locationKey": "chunk30"
+  },
+  {
+    "name": "2A247F1062907D0772723DC39FD64A36.pc_package",
+    "locationKey": "fullgame_temp"
+  },
+  {
+    "name": "chunk0.rpkg",
+    "locationKey": "233093/chunk0"
+  },
+  {
+    "name": "chunk1.rpkg",
+    "locationKey": "233093/chunk1"
+  },
+  {
+    "name": "chunk0.rpkg",
+    "locationKey": "238193/chunk0"
+  },
+  {
+    "name": "chunk1.rpkg",
+    "locationKey": "238193/chunk1"
+  }
+]

@@ -1,0 +1,522 @@
+{
+  "h1": {
+    "chunk0": {
+      "codename": null,
+      "name": "Polar Bear / Base",
+      "location": [
+        "ICA Facility"
+      ]
+    },
+    "dlc0": {
+      "codename": "Paris",
+      "name": "Peacock",
+      "location": [
+        "Paris"
+      ]
+    },
+    "dlc1": {
+      "codename": "Coastal Town",
+      "name": "Octopus",
+      "location": [
+        "Sapienza"
+      ]
+    },
+    "dlc2": {
+      "codename": "Marrakesh",
+      "name": "Spider",
+      "location": [
+        "Marrakesh"
+      ]
+    },
+    "dlc3": {
+      "codename": null,
+      "name": "Copperhead, Python & Mamba",
+      "location": [
+        "Sapienza",
+        "Marrakesh"
+      ]
+    },
+    "dlc4": {
+      "codename": "Bangkok",
+      "name": "Tiger",
+      "location": [
+        "Bangkok"
+      ]
+    },
+    "dlc5": {
+      "codename": "Colorado",
+      "name": "Bull",
+      "location": [
+        "Colorado"
+      ]
+    },
+    "dlc6": {
+      "codename": "Hokkaido",
+      "name": "Snowcrane",
+      "location": [
+        "Hokkaido"
+      ]
+    }
+  },
+  "h2": {
+    "chunk0": {
+      "codename": null,
+      "name": "Polar Bear / Base",
+      "location": [
+        "ICA Facility",
+        "Hawke's Bay"
+      ]
+    },
+    "dlc0": {
+      "codename": "Paris",
+      "name": "Peacock",
+      "location": [
+        "Paris"
+      ],
+      "depotId": 950540
+    },
+    "dlc1": {
+      "codename": "Coastal Town",
+      "name": "Octopus",
+      "location": [
+        "Sapienza"
+      ],
+      "depotId": 950550
+    },
+    "dlc2": {
+      "codename": "Marrakesh",
+      "name": "Spider",
+      "location": [
+        "Marrakesh"
+      ],
+      "depotId": 950551
+    },
+    "dlc3": {
+      "codename": null,
+      "name": "Copperhead, Python & Mamba",
+      "location": [
+        "Sapienza",
+        "Marrakesh"
+      ],
+      "depotId": 950552
+    },
+    "dlc4": {
+      "codename": "Bangkok",
+      "name": "Tiger",
+      "location": [
+        "Bangkok"
+      ],
+      "depotId": 950553
+    },
+    "dlc5": {
+      "codename": "Colorado",
+      "name": "Bull",
+      "location": [
+        "Colorado"
+      ],
+      "depotId": 950554
+    },
+    "dlc6": {
+      "codename": "Hokkaido",
+      "name": "Snowcrane",
+      "location": [
+        "Hokkaido"
+      ],
+      "depotId": 950555
+    },
+    "dlc7": {
+      "codename": "New Zealand",
+      "name": "Sheep",
+      "location": [
+        "Hawke's Bay"
+      ],
+      "depotId": 950556
+    },
+    "dlc8": {
+      "codename": "Miami",
+      "name": "Flamingo",
+      "location": [
+        "Miami"
+      ],
+      "depotId": 950557
+    },
+    "dlc9": {
+      "codename": "Colombia",
+      "name": "Hippo",
+      "location": [
+        "Santa Fortuna"
+      ],
+      "depotId": 950558
+    },
+    "dlc10": {
+      "codename": "Mumbai",
+      "name": "Mongoose",
+      "location": [
+        "Mumbai"
+      ],
+      "depotId": 950559
+    },
+    "dlc11": {
+      "codename": "Suburbia",
+      "name": "Skunk",
+      "location": [
+        "Whittleton Creek"
+      ],
+      "depotId": 950560
+    },
+    "dlc12": {
+      "codename": "The Ark",
+      "name": "Magpie",
+      "location": [
+        "Isle of Sgàil"
+      ],
+      "depotId": 950561
+    },
+    "dlc13": {
+      "codename": "Austria",
+      "name": "Hawk",
+      "location": [
+        "Himmelstein"
+      ],
+      "depotId": 950562,
+      "map": "Himmelstein Sniper Map"
+    },
+    "dlc14": {
+      "codename": "Salty",
+      "name": "Seagull",
+      "location": [
+        "Hantu Port"
+      ],
+      "depotId": 957733,
+      "map": "Hantu Port Sniper Map"
+    },
+    "dlc15": {
+      "codename": null,
+      "name": "Anaconda & KingCobra",
+      "location": [
+        "Santa Fortuna",
+        "Mumbai"
+      ],
+      "depotId": 957695
+    },
+    "dlc16": {
+      "codename": "Greedy",
+      "name": "Raccoon",
+      "location": [
+        "New York"
+      ],
+      "depotId": 957730
+    },
+    "dlc17": {
+      "codename": "Caged",
+      "name": "Falcon",
+      "location": [
+        "Siberia"
+      ],
+      "depotId": 957735,
+      "map": "Prison Sniper Map"
+    },
+    "dlc18": {
+      "codename": null,
+      "name": "Cottonmouth & GartenSnake",
+      "location": [
+        "Miami",
+        "Whittleton Creek"
+      ],
+      "depotId": 957696
+    },
+    "dlc19": {
+      "codename": "Opulent",
+      "name": "Stingray",
+      "location": [
+        "Haven Island"
+      ],
+      "depotId": 957731
+    }
+  },
+  "h3": {
+    "chunk0": {
+      "codename": "Golden",
+      "name": "Gecko / Boot",
+      "location": [
+        "Dubai"
+      ],
+      "parent": null
+    },
+    "chunk1": {
+      "codename": null,
+      "name": "Base",
+      "location": [],
+      "parent": "Super"
+    },
+    "chunk2": {
+      "codename": null,
+      "name": "Season3",
+      "location": [],
+      "parent": "Base"
+    },
+    "chunk3": {
+      "codename": "Ancestral",
+      "name": "Bulldog",
+      "location": [
+        "Dartmoor"
+      ],
+      "parent": "Season3"
+    },
+    "chunk4": {
+      "codename": "Edgy",
+      "name": "Fox",
+      "location": [
+        "Berlin"
+      ],
+      "parent": "Season3"
+    },
+    "chunk5": {
+      "codename": "Elegant",
+      "name": "Llama",
+      "location": [
+        "Mendoza"
+      ],
+      "parent": "Season3"
+    },
+    "chunk6": {
+      "codename": "Wet",
+      "name": "Rat",
+      "location": [
+        "Chongqing"
+      ],
+      "parent": "Season3"
+    },
+    "chunk7": {
+      "codename": "Trapped",
+      "name": "Wolverine",
+      "location": [
+        "Romania"
+      ],
+      "parent": "Season3"
+    },
+    "chunk8": {
+      "codename": null,
+      "name": "Legacy",
+      "location": [],
+      "parent": "Base"
+    },
+    "chunk9": {
+      "codename": null,
+      "name": "Season2",
+      "location": [],
+      "parent": "Legacy"
+    },
+    "chunk10": {
+      "codename": "Opulent",
+      "name": "Stingray",
+      "location": [
+        "Haven Island"
+      ],
+      "parent": "Season2"
+    },
+    "chunk11": {
+      "codename": "Caged",
+      "name": "Falcon",
+      "location": [
+        "Siberia"
+      ],
+      "parent": "Season2",
+      "map": "Prison Sniper Map"
+    },
+    "chunk12": {
+      "codename": "Greedy",
+      "name": "Raccoon",
+      "location": [
+        "New York"
+      ],
+      "parent": "Season2"
+    },
+    "chunk13": {
+      "codename": "Salty",
+      "name": "Seagull",
+      "location": [
+        "Hantu Port"
+      ],
+      "parent": "Season2",
+      "map": "Hantu Port Sniper Map"
+    },
+    "chunk14": {
+      "codename": "Austria",
+      "name": "Hawk",
+      "location": [
+        "Himmelstein"
+      ],
+      "parent": "Season2",
+      "map": "Himmelstein Sniper Map"
+    },
+    "chunk15": {
+      "codename": "The Ark",
+      "name": "Magpie",
+      "location": [
+        "Isle of Sgàil"
+      ],
+      "parent": "Season2"
+    },
+    "chunk16": {
+      "codename": "Suburbia",
+      "name": "Skunk",
+      "location": [
+        "Whittleton Creek"
+      ],
+      "parent": "Season2"
+    },
+    "chunk17": {
+      "codename": "Mumbai",
+      "name": "Mongoose",
+      "location": [
+        "Mumbai"
+      ],
+      "parent": "Season2"
+    },
+    "chunk18": {
+      "codename": "Colombia",
+      "name": "Hippo",
+      "location": [
+        "Santa Fortuna"
+      ],
+      "parent": "Season2"
+    },
+    "chunk19": {
+      "codename": "Miami",
+      "name": "Flamingo",
+      "location": [
+        "Miami"
+      ],
+      "parent": "Season2"
+    },
+    "chunk20": {
+      "codename": "New Zealand",
+      "name": "Sheep",
+      "location": [
+        "Hawke's Bay"
+      ],
+      "parent": "Season2"
+    },
+    "chunk21": {
+      "codename": null,
+      "name": "Season1",
+      "location": [],
+      "parent": "Legacy"
+    },
+    "chunk22": {
+      "codename": "Hokkaido",
+      "name": "Snowcrane",
+      "location": [
+        "Hokkaido"
+      ],
+      "parent": "Season1"
+    },
+    "chunk23": {
+      "codename": "Colorado",
+      "name": "Bull",
+      "location": [
+        "Colorado"
+      ],
+      "parent": "Season1"
+    },
+    "chunk24": {
+      "codename": "Bangkok",
+      "name": "Tiger",
+      "location": [
+        "Bangkok"
+      ],
+      "parent": "Season1"
+    },
+    "chunk25": {
+      "codename": "Marrakesh",
+      "name": "Spider",
+      "location": [
+        "Marrakesh"
+      ],
+      "parent": "Season1"
+    },
+    "chunk26": {
+      "codename": "Coastal Town",
+      "name": "Octopus",
+      "location": [
+        "Sapienza"
+      ],
+      "parent": "Season1"
+    },
+    "chunk27": {
+      "codename": "Paris",
+      "name": "Peacock",
+      "location": [
+        "Paris"
+      ],
+      "parent": "Season1"
+    },
+    "chunk28": {
+      "codename": "Rocky",
+      "name": "Dugong",
+      "location": [
+        "Ambrose Island"
+      ],
+      "parent": "Season3"
+    },
+    "chunk29": {
+      "codename": "Snug",
+      "name": "Vanilla",
+      "location": [
+        "Secret Location (Safehouse)"
+      ],
+      "parent": "Season3"
+    },
+    "chunk30": {
+      "codename": "Golden",
+      "name": "Gecko",
+      "location": [
+        "Dubai"
+      ]
+    }
+  },
+  "alphaJan2015": {
+    "fullgame_temp": {
+      "name": "Full game",
+      "codename": null,
+      "location": [
+        "Paris",
+        "Sapienza"
+      ]
+    }
+  },
+  "alphaJuly2015": {
+    "233093/chunk0": {
+      "name": "Base",
+      "codename": null,
+      "location": []
+    },
+    "233093/chunk1": {
+      "name": "Fashion Show",
+      "codename": null,
+      "location": [
+        "Paris"
+      ]
+    },
+    "238193/chunk0": {
+      "name": "Base",
+      "codename": null,
+      "location": [
+        "ICA Facility"
+      ]
+    },
+    "238193/chunk1": {
+      "name": "Missions",
+      "codename": null,
+      "location": [
+        "Paris",
+        "Marrakesh",
+        "Sapienza",
+        "Colorado",
+        "Bangkok",
+        "Hokkaido"
+      ]
+    }
+  }
+}
