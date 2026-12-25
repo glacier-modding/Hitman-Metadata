@@ -1,0 +1,688 @@
+[
+  {
+    "game": "h1",
+    "releaseIds": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "serverVersion": "6.55.0",
+    "resourcePackages": [
+      0
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "serverVersion": "6.56.0",
+    "resourcePackages": [
+      1
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "serverVersion": "6.57.0",
+    "resourcePackages": [
+      2
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "serverVersion": "6.58.0",
+    "resourcePackages": [
+      3
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [],
+    "serverVersion": "6.60.0",
+    "resourcePackages": [
+      4
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "serverVersion": "6.61.0",
+    "resourcePackages": [
+      5
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [
+      30,
+      31,
+      32
+    ],
+    "serverVersion": "6.62.0",
+    "resourcePackages": [
+      6
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [
+      33,
+      34,
+      35,
+      36
+    ],
+    "serverVersion": "6.63.0",
+    "resourcePackages": [
+      7
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "serverVersion": "6.64.0",
+    "resourcePackages": [
+      8
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "serverVersion": "6.66.0",
+    "resourcePackages": [
+      9
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "serverVersion": "6.67.0",
+    "resourcePackages": [
+      10
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [
+      52,
+      53,
+      54
+    ],
+    "serverVersion": "6.69.0",
+    "resourcePackages": [
+      11
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [
+      55,
+      56
+    ],
+    "serverVersion": "6.70.0",
+    "resourcePackages": [
+      12
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [
+      57,
+      58,
+      59
+    ],
+    "serverVersion": "6.71.0",
+    "resourcePackages": [
+      13
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [
+      60
+    ],
+    "serverVersion": "6.72.0",
+    "resourcePackages": [
+      14
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [
+      61,
+      62
+    ],
+    "serverVersion": "6.73.0",
+    "resourcePackages": [
+      15
+    ]
+  },
+  {
+    "game": "h1",
+    "releaseIds": [
+      63,
+      65,
+      66,
+      67
+    ],
+    "serverVersion": "6.74.0",
+    "resourcePackages": [
+      16
+    ]
+  },
+  {
+    "game": "h2",
+    "releaseIds": [
+      68,
+      69
+    ],
+    "serverVersion": "7.4.0",
+    "resourcePackages": [
+      17
+    ]
+  },
+  {
+    "game": "h2",
+    "releaseIds": [
+      70
+    ],
+    "serverVersion": "7.5.0",
+    "resourcePackages": [
+      18
+    ]
+  },
+  {
+    "game": "h2",
+    "releaseIds": [
+      71,
+      72
+    ],
+    "serverVersion": "7.6.0",
+    "resourcePackages": [
+      19
+    ]
+  },
+  {
+    "game": "h2",
+    "releaseIds": [
+      73,
+      74,
+      75,
+      76
+    ],
+    "serverVersion": "7.7.0",
+    "resourcePackages": [
+      20
+    ]
+  },
+  {
+    "game": "h2",
+    "releaseIds": [
+      77,
+      78,
+      79
+    ],
+    "serverVersion": "7.8.0",
+    "resourcePackages": [
+      21
+    ]
+  },
+  {
+    "game": "h2",
+    "releaseIds": [
+      80
+    ],
+    "serverVersion": "7.9.0",
+    "resourcePackages": [
+      22
+    ]
+  },
+  {
+    "game": "h2",
+    "releaseIds": [
+      81,
+      82
+    ],
+    "serverVersion": "7.10.0",
+    "resourcePackages": [
+      23
+    ]
+  },
+  {
+    "game": "h2",
+    "releaseIds": [
+      83,
+      84
+    ],
+    "serverVersion": "7.11.0",
+    "resourcePackages": [
+      24
+    ]
+  },
+  {
+    "game": "h2",
+    "releaseIds": [
+      85
+    ],
+    "serverVersion": "7.12.0",
+    "resourcePackages": [
+      25
+    ]
+  },
+  {
+    "game": "h2",
+    "releaseIds": [
+      86,
+      87,
+      88
+    ],
+    "serverVersion": "7.13.0",
+    "resourcePackages": [
+      26
+    ]
+  },
+  {
+    "game": "h2",
+    "releaseIds": [
+      89
+    ],
+    "serverVersion": "7.14.0",
+    "resourcePackages": [
+      27
+    ]
+  },
+  {
+    "game": "h2",
+    "releaseIds": [
+      90,
+      91
+    ],
+    "serverVersion": "7.15.0",
+    "resourcePackages": [
+      28
+    ]
+  },
+  {
+    "game": "h2",
+    "releaseIds": [
+      92,
+      93
+    ],
+    "serverVersion": "7.16.0",
+    "resourcePackages": [
+      29
+    ]
+  },
+  {
+    "game": "h2",
+    "releaseIds": [
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "serverVersion": "7.17.0",
+    "resourcePackages": [
+      30
+    ]
+  },
+  {
+    "game": "h2",
+    "releaseIds": [],
+    "serverVersion": "7.21.0",
+    "resourcePackages": [
+      31
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      100,
+      101,
+      102
+    ],
+    "serverVersion": "8.1.0",
+    "resourcePackages": [
+      32
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      103
+    ],
+    "serverVersion": "8.2.0",
+    "resourcePackages": [
+      33
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      104,
+      105
+    ],
+    "serverVersion": "8.3.0",
+    "resourcePackages": [
+      34
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      106
+    ],
+    "serverVersion": "8.4.0",
+    "resourcePackages": [
+      35
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      107,
+      108
+    ],
+    "serverVersion": "8.5.0",
+    "resourcePackages": [
+      36
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      109,
+      110
+    ],
+    "serverVersion": "8.6.0",
+    "resourcePackages": [
+      37
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      111,
+      112,
+      113,
+      114,
+      115,
+      116
+    ],
+    "serverVersion": "8.7.0",
+    "resourcePackages": [
+      38
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      117,
+      118
+    ],
+    "serverVersion": "8.8.0",
+    "resourcePackages": [
+      39
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      119
+    ],
+    "serverVersion": "8.9.0",
+    "resourcePackages": [
+      40
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      120
+    ],
+    "serverVersion": "8.10.0",
+    "resourcePackages": [
+      41
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      121
+    ],
+    "serverVersion": "8.11.0",
+    "resourcePackages": [
+      42
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      122
+    ],
+    "serverVersion": "8.12.0",
+    "resourcePackages": [
+      43
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      123
+    ],
+    "serverVersion": "8.13.0",
+    "resourcePackages": [
+      44
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      124,
+      125,
+      126
+    ],
+    "serverVersion": "8.14.0",
+    "resourcePackages": [
+      45
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      127,
+      128
+    ],
+    "serverVersion": "8.15.0",
+    "resourcePackages": [
+      46
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      129,
+      130
+    ],
+    "serverVersion": "8.16.0",
+    "resourcePackages": [
+      47
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      131
+    ],
+    "serverVersion": "8.17.0",
+    "resourcePackages": [
+      48
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      132,
+      133
+    ],
+    "serverVersion": "8.18.0",
+    "resourcePackages": [
+      49
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      134,
+      135,
+      136
+    ],
+    "serverVersion": "8.19.0",
+    "resourcePackages": [
+      50
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      137,
+      138
+    ],
+    "serverVersion": "8.20.0",
+    "resourcePackages": [
+      51
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      143,
+      144
+    ],
+    "serverVersion": "8.21.0",
+    "resourcePackages": [
+      52
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      145,
+      147
+    ],
+    "serverVersion": "8.22.0",
+    "resourcePackages": [
+      53
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      148
+    ],
+    "serverVersion": "8.23.0",
+    "resourcePackages": [
+      54
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      150,
+      151
+    ],
+    "serverVersion": "8.24.0",
+    "resourcePackages": [
+      55
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      152
+    ],
+    "serverVersion": "8.25.0",
+    "resourcePackages": [
+      56
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      154,
+      156
+    ],
+    "serverVersion": "8.26.0",
+    "resourcePackages": [
+      57
+    ]
+  },
+  {
+    "game": "h3",
+    "releaseIds": [
+      155,
+      157,
+      158
+    ],
+    "serverVersion": "8.28.0",
+    "resourcePackages": [
+      58
+    ]
+  },
+  {
+    "game": "sa",
+    "releaseIds": [],
+    "serverVersion": "7.3.446",
+    "versionId": 83,
+    "resourcePackages": [
+      59
+    ]
+  }
+]
